@@ -13,11 +13,11 @@ A **ClownPierce-themed Fabric mod** inspired by Doctor4t, adding a custom scythe
 - **Minecraft Version:** 1.20.1 – 1.20.6
 - **Platform:** Fabric (Client & Server)
 - **Dependencies:**
-  - Fabric Loader (0.14.22+) [![Fabric Loader](https://img.shields.io/badge/Fabric_Loader-Download-dbd0b4?logo=fabric)](https://fabricmc.net/)
-  - Fabric API [![Fabric API](https://img.shields.io/badge/Fabric_API-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/mod/fabric-api)
+  - [![Fabric Loader](https://img.shields.io/badge/Fabric_Loader-Download-dbd0b4?logo=fabric)](https://fabricmc.net/) (0.14.22+) 
+  - [![Fabric API](https://img.shields.io/badge/Fabric_API-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/mod/fabric-api)
   - Java 17+
 
-- **Recommended:** Mod Menu [![Mod Menu](https://img.shields.io/badge/Mod_Menu-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/mod/modmenu)
+- **Recommended:** [![Mod Menu](https://img.shields.io/badge/Mod_Menu-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/mod/modmenu)
 
 ---
 
