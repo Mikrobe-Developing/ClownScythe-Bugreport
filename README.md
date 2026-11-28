@@ -2,7 +2,7 @@
 
 [![Download](https://img.shields.io/badge/Downloads-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/mod/clownscythe)
 [![Platform](https://img.shields.io/badge/Platform-Fabric-dbd0b4?logo=fabric)](https://fabricmc.net)
-[![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.x-1.21.x-green?logo=minecraft)](https://minecraft.net)
+[![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.x-green?logo=minecraft)](https://minecraft.net)
 
 A **ClownPierce-themed Fabric mod** inspired by Doctor4t, adding a custom scythe, blood mechanics, custom enchantments, a boss dungeon, and more. Designed to pair with the official ClownPierce-themed texture pack.
 
