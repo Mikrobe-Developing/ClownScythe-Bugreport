@@ -52,4 +52,4 @@ Find the **Blood Compass** in desert pyramids to locate an underground dungeon c
 
 - **Config:** Customize settings via the in-game UI (**Mod Menu**) or edit `.minecraft/config/clownpierce.json`.
 - **Bug Reports:** Please report bugs or suggest features via the [![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-black?logo=github)](../../issues).
-- **License:** [![CC BY-ND 4.0](https://img.shields.io/badge/License-CC--BY--ND--4.0-blue)](LICENSE)
+- **License:** [![CC BY-ND 4.0](https://img.shields.io/badge/License-CC--BY--ND--4.0-blue)](http://creativecommons.org/licenses/by-nc-nd/4.0/)
