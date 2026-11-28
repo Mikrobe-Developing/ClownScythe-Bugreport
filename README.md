@@ -1,6 +1,6 @@
 # ClownPierce's Scythe 🩸
 
-[![Modrinth Downloads](https://img.shields.io/modrinth/dt/clownscythe?logo=modrinth&color=00AF5C)](https://modrinth.com/mod/clownscythe)
+[![Downloads](https://img.shields.io/badge/Downloads-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/mod/clownscythe)
 [![Platform](https://img.shields.io/badge/Platform-Fabric-dbd0b4?logo=fabric)](https://fabricmc.net)
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.x-green?logo=minecraft)](https://minecraft.net)
 
