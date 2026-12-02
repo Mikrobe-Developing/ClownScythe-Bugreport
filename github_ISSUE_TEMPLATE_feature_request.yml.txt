@@ -1,0 +1,48 @@
+name: "💡 Feature request"
+description: "Suggest an improvement or new feature for the mod."
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion! Check existing issues first, and keep each request focused on one idea.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or opportunity does this address?
+      description: Explain why this would improve the mod or solve a problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see?
+      description: Describe how the feature might work. Include examples if useful.
+      placeholder: "For example: Add a config option to disable Blood Aura particles."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the mod is this about?
+      options:
+        - Clown's Scythe or combat
+        - Blood Auras or kill progression
+        - Blood Beam
+        - Custom enchantments
+        - Blood Compass or dungeon
+        - Configuration
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or extra context
+      description: Mention any workarounds, examples, or related ideas.
