@@ -8,6 +8,7 @@
     <img src="https://img.shields.io/badge/GitHub-Report%20an%20Issue-181717?style=for-the-badge&logo=github&logoColor=white" alt="Report an issue">
   </a>
 </p>
+
 [![Platform](https://img.shields.io/badge/Platform-Fabric-dbd0b4?logo=fabric)](https://fabricmc.net)
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.1--1.20.6-green?logo=minecraft)](https://minecraft.net)
 
