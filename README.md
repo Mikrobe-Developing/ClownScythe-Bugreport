@@ -115,7 +115,7 @@ If an issue is related to the mod, please report it even if you are unsure wheth
 
 ## 🔍 Before Opening an Issue
 
-Before submitting a new report, please take a moment to check the following.
+<details> <summary>Before submitting a new report, please take a moment to check the following.</summary>
 
 1. **Search existing issues.** Someone else may have already reported the same problem.
 2. **Check your mod version.** Make sure you're using a version intended for your Minecraft version.
@@ -124,6 +124,7 @@ Before submitting a new report, please take a moment to check the following.
 5. **Check your configuration.** A disabled feature or customized value may explain the behavior.
 6. **Try to reproduce the issue.** If possible, repeat the same actions and see whether the bug happens again.
 7. **Test without other mods if practical.** This can help identify compatibility conflicts.
+</details>
 
 You do not need to perform every troubleshooting step before reporting a serious issue. If the game crashes, a world becomes corrupted, or the problem prevents you from playing, please report it with the information you have available.
 
