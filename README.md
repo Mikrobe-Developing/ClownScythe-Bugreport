@@ -239,6 +239,21 @@ Make sure all installed versions are compatible with your Minecraft version.
 
 ---
 
+## 🔗 Links and Resources
+
+| Resource | Link |
+|---|---|
+| Modrinth Project | [ClownPierce's Scythe](https://modrinth.com/mod/clownscythe) |
+| Report a Bug | [Open GitHub Issues](../../issues) |
+| View Existing Issues | [Browse Issues](../../issues) |
+| Create a New Issue | [New Issue](../../issues/new) |
+| Minecraft | [Official Minecraft Website](https://www.minecraft.net/) |
+| Fabric | [Fabric Loader and Documentation](https://fabricmc.net/) |
+| Fabric API | [Fabric API on Modrinth](https://modrinth.com/mod/fabric-api) |
+| Mod Menu | [Mod Menu on Modrinth](https://modrinth.com/mod/modmenu) |
+
+---
+
 ## 🚀 Features
 
 ### ⚔️ The Clown's Scythe
