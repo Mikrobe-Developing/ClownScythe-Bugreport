@@ -54,6 +54,81 @@ Please keep issues focused on one topic, provide as much detail as possible, and
 
 ---
 
+## 🐛 What Can I Report?
+
+You can use this repository to report issues related to any part of the mod.
+
+<details>
+<summary>⚔️ Gameplay and Combat</summary>
+
+- The scythe deals incorrect damage.
+- Lifesteal does not work as expected.
+- Enemies are not pulled toward the player.
+- Kill progression does not update correctly.
+- Blood Aura abilities fail to unlock or activate.
+- Blood Beam does not fire, deal damage, or transfer status effects correctly.
+- Custom enchantments do not behave as intended.
+- Cooldowns, health costs, or combat effects are incorrect.
+
+</details>
+
+<details> <summary>🏰 Dungeon and Boss</summary>
+
+- The Blood Compass does not behave correctly.
+- The dungeon fails to generate or generates incorrectly.
+- Dungeon rooms, corridors, gates, or secret passages are broken.
+- Enemy waves fail to start, progress, or finish.
+- Dungeon progression becomes stuck.
+- Dungeon state is lost after restarting the world or server.
+- The Scythe Guardian fails to spawn, behaves incorrectly, or cannot be defeated.
+- Boss attacks, phases, animations, or drops do not work correctly.
+- Multiplayer dungeon progression behaves unexpectedly.
+
+</details>
+
+<details>
+<summary>🎨 Client and Visual Issues</summary>
+
+- HUD indicators display incorrect information.
+- Particles are missing or appear in the wrong location.
+- The boss model, texture, or animations render incorrectly.
+- Advancement progress does not update.
+- Notifications or tooltips are missing or incorrect.
+- The game crashes when opening a screen or performing an action.
+
+</details>
+
+<details> <summary>⚙️ Configuration and Compatibility</summary>
+
+- A configuration option does not work.
+- Configuration values reset unexpectedly.
+- The Mod Menu configuration screen fails to open.
+- The mod conflicts with another mod.
+- A dedicated server crashes or behaves incorrectly.
+- The game crashes during startup, world loading, or gameplay.
+
+</details>
+
+If an issue is related to the mod, please report it even if you are unsure whether it is a bug.
+
+---
+
+## 🔍 Before Opening an Issue
+
+Before submitting a new report, please take a moment to check the following.
+
+1. **Search existing issues.** Someone else may have already reported the same problem.
+2. **Check your mod version.** Make sure you're using a version intended for your Minecraft version.
+3. **Verify your installation.** Confirm that Fabric Loader and Fabric API are installed correctly.
+4. **Read the mod description.** Some mechanics have specific requirements, unlock conditions, or configurable behavior.
+5. **Check your configuration.** A disabled feature or customized value may explain the behavior.
+6. **Try to reproduce the issue.** If possible, repeat the same actions and see whether the bug happens again.
+7. **Test without other mods if practical.** This can help identify compatibility conflicts.
+
+You do not need to perform every troubleshooting step before reporting a serious issue. If the game crashes, a world becomes corrupted, or the problem prevents you from playing, please report it with the information you have available.
+
+---
+
 ## ⚙️ Requirements & Compatibility
 
 - **Minecraft Version:** 1.20.1 – 1.20.6
