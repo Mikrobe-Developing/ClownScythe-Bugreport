@@ -109,7 +109,7 @@ You can use this repository to report issues related to any part of the mod.
 </details>
 
 If an issue is related to the mod, please report it even if you are unsure whether it is a bug.
-
+<br><br>
 <details><summary>🔍 Before Opening an Issue</summary>
 Before submitting a new report, please take a moment to check the following.
   
@@ -169,6 +169,51 @@ If you use a custom Minecraft launcher or game directory, your logs may be store
 
 ---
 
+🛠️ Troubleshooting
+
+<details><summary>Before or after reporting an issue, the following steps may help.</summary>
+
+### The Game Crashes on Startup
+
+- Confirm that your Minecraft version is supported by the installed mod version.
+- Check that Fabric Loader and Fabric API are installed correctly.
+- Make sure you are using a compatible Java version.
+- Remove duplicate or outdated copies of the mod JAR.
+- Check `latest.log` and the crash report for the first relevant error.
+
+### The Scythe or Its Abilities Do Not Work
+
+- Verify that you are using the correct item.
+- Check whether the ability requires a specific kill milestone, cooldown, or resource.
+- Review the mod's configuration settings.
+- Test the behavior in a fresh world if it is safe and practical to do so.
+- Include the exact action that causes the problem in your report.
+
+### The Dungeon Is Stuck
+
+- Check whether enemies remain in the current encounter.
+- Verify that the encounter has actually started.
+- Allow time for the game to update its encounter state.
+- Record the floor, wave, and approximate location where the problem occurs.
+- Avoid deleting world files or manually modifying saved data before backing up the world.
+
+### The Boss Is Missing or Behaves Incorrectly
+
+- Check whether the relevant dungeon encounter has been completed and the boss should be present.
+- Record what happened immediately before the boss disappeared or became unresponsive.
+- If the issue occurs after restarting a world or server, include that detail.
+- Attach relevant server and client logs when possible.
+
+### The Problem Only Happens with Other Mods
+
+- Record the names and versions of the mods involved.
+- Try to reproduce the problem with a smaller set of mods, if practical.
+- Include logs from the affected environment.
+- Do not assume that a particular mod is responsible until there is evidence supporting that conclusion.
+
+These are general troubleshooting suggestions, not guarantees that the underlying problem can be resolved without a fix.
+</details>
+
 ## ⚙️ Requirements & Compatibility
 
 - **Minecraft Version:** 1.20.1 – 1.20.6
@@ -218,6 +263,48 @@ Find the **Blood Compass** in desert pyramids to locate an underground dungeon c
 * **5 Themed Floors:** Fight through storage rooms, prison cells, labs, catacombs, and a final temple.
 * **Bosses:** Face wave encounters culminating in the **Iron Warden** and the final multi-phase boss, the **Scythe Guardian** (500 HP).
 * **Loot:** Rewards include the Clown's Scythe and pre-enchanted Netherite Armor.
+
+---
+
+## ❓ Frequently Asked Questions
+
+### Where can I download the mod?
+
+Download the mod from its official Modrinth project page:
+
+**[Download ClownPierce's Scythe](https://modrinth.com/mod/clownscythe)**
+
+### Is this repository where I download the mod?
+
+No. This repository is intended for bug reports, issue tracking, and suggestions. Downloadable mod releases are available on Modrinth.
+
+### Do I need to include a crash report?
+
+Not always. Crash reports are particularly useful for crashes, while `latest.log`, screenshots, videos, and reproduction steps can also help investigate bugs that do not crash the game.
+
+### What if I cannot reproduce the issue?
+
+You can still report it. Explain what you were doing when it happened, how frequently it occurs, and any details that might help identify the cause.
+
+### What if someone has already reported my bug?
+
+Open the existing issue and add any relevant information you have, such as additional reproduction steps, logs, or details about your Minecraft setup.
+
+### Can I request new features here?
+
+Yes. Please clearly identify your issue as a feature request and explain the idea and its benefits.
+
+### How long will it take to fix my bug?
+
+There is no guaranteed timeframe. I work on the mod in spare time, and the complexity and priority of each issue can vary.
+
+### What if I discover a security or privacy vulnerability?
+
+Do not publicly post sensitive exploit details, private credentials, or personal information. Contact me privately through an issue, where you say, you found one, please include your Discord username, so I can DM you.
+
+### Where can I ask other questions?
+
+For downloads and general project information, start with the [Modrinth project page](https://modrinth.com/mod/clownscythe).
 
 ---
 
