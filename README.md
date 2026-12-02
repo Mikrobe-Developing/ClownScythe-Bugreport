@@ -106,10 +106,23 @@ You can use this repository to report issues related to any part of the mod.
 - The mod conflicts with another mod.
 - A dedicated server crashes or behaves incorrectly.
 - The game crashes during startup, world loading, or gameplay.
-
 </details>
 
 If an issue is related to the mod, please report it even if you are unsure whether it is a bug.
+
+<details><summary>🔍 Before Opening an Issue</summary>
+Before submitting a new report, please take a moment to check the following.
+  
+1. **Search existing issues.** Someone else may have already reported the same problem.
+2. **Check your mod version.** Make sure you're using a version intended for your Minecraft version.
+3. **Verify your installation.** Confirm that Fabric Loader and Fabric API are installed correctly.
+4. **Read the mod description.** Some mechanics have specific requirements, unlock conditions, or configurable behavior.
+5. **Check your configuration.** A disabled feature or customized value may explain the behavior.
+6. **Try to reproduce the issue.** If possible, repeat the same actions and see whether the bug happens again.
+7. **Test without other mods if practical.** This can help identify compatibility conflicts.
+
+You do not need to perform every troubleshooting step before reporting a serious issue. If the game crashes, a world becomes corrupted, or the problem prevents you from playing, please report it with the information you have available.
+</details>
 
 <details>
 <summary>What to Include?</summary>
@@ -129,23 +142,29 @@ If an issue is related to the mod, please report it even if you are unsure wheth
 | Logs | Relevant error messages, stack traces, or crash reports |
 | Reproducibility | Whether the issue happens every time or only occasionally |
 
+<details><summary>📂 Getting Your Minecraft Logs</summary>
+
+Logs are particularly useful for diagnosing crashes, unexpected behavior, and compatibility problems.
+
+Your latest Minecraft log is usually located at:
+
+**Windows**
+```text
+%appdata%\.minecraft\logs\latest.log
+```
+
+**Linux**
+```text
+~/.minecraft/logs/latest.log
+```
+
+**macOS**
+```text
+~/Library/Application Support/minecraft/logs/latest.log
+```
+
+If you use a custom Minecraft launcher or game directory, your logs may be stored somewhere else. Check your launcher's instance settings.
 </details>
-
----
-
-## 🔍 Before Opening an Issue
-
-<details><summary>Before submitting a new report, please take a moment to check the following.</summary>
-
-1. **Search existing issues.** Someone else may have already reported the same problem.
-2. **Check your mod version.** Make sure you're using a version intended for your Minecraft version.
-3. **Verify your installation.** Confirm that Fabric Loader and Fabric API are installed correctly.
-4. **Read the mod description.** Some mechanics have specific requirements, unlock conditions, or configurable behavior.
-5. **Check your configuration.** A disabled feature or customized value may explain the behavior.
-6. **Try to reproduce the issue.** If possible, repeat the same actions and see whether the bug happens again.
-7. **Test without other mods if practical.** This can help identify compatibility conflicts.
-
-You do not need to perform every troubleshooting step before reporting a serious issue. If the game crashes, a world becomes corrupted, or the problem prevents you from playing, please report it with the information you have available.
 </details>
 
 ---
@@ -160,8 +179,6 @@ You do not need to perform every troubleshooting step before reporting a serious
   - Java 17+
 
 - **Recommended:** [![Mod Menu](https://img.shields.io/badge/Mod_Menu-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/mod/modmenu)
-
----
 
 ---
 
