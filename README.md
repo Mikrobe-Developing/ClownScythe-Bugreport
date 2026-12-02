@@ -67,6 +67,20 @@ Please keep issues focused on one topic, provide as much detail as possible, and
 
 ---
 
+---
+
+## 📥 Installation
+
+1. Install [Fabric Loader](https://fabricmc.net/).
+2. Download [Fabric API](https://modrinth.com/mod/fabric-api).
+3. Download the latest compatible version of [ClownPierce's Scythe](https://modrinth.com/mod/clownscythe).
+4. Place the downloaded `.jar` files into your `.minecraft/mods` folder.
+5. Launch Minecraft using the Fabric profile.
+
+Make sure all installed versions are compatible with your Minecraft version.
+
+---
+
 ## 🚀 Features
 
 ### ⚔️ The Clown's Scythe
