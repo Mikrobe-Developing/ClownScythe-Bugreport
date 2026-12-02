@@ -8,6 +8,44 @@ A **ClownPierce-themed Fabric mod** inspired by Doctor4t, adding a custom scythe
 
 ---
 
+## 🐛 Issues & Feedback
+
+Found a bug, have an idea for an improvement, or want to suggest a new feature? Feel free to create an issue on GitHub!
+
+[![GitHub Issues](https://img.shields.io/badge/GitHub-Create_an_Issue-black?logo=github)](../../issues/new)
+
+Before creating an issue, please check whether someone has already reported the same problem or suggested the same idea.
+
+### 🐞 Bug Reports
+When reporting a bug, please include as much information as possible:
+
+- **Description:** Clearly explain what happened.
+- **Steps to Reproduce:** Describe how to trigger the bug step by step.
+- **Expected Behavior:** Explain what you expected to happen.
+- **Actual Behavior:** Explain what happened instead.
+- **Versions:** Include your Minecraft version, mod version, and Fabric Loader version.
+- **Logs & Screenshots:** Attach relevant crash reports, logs, or screenshots if available.
+
+### 💡 Improvements & New Features
+Have an idea for something that could make the mod better? Suggestions are always welcome!
+
+Please include:
+- **Description:** Explain your idea and how it would work.
+- **Purpose:** Explain what problem it would solve or why it would be a good addition.
+- **Details:** Include any additional information, examples, or suggestions that might help.
+
+### 📝 How to Create an Issue
+1. Open the [GitHub Issues page](../../issues).
+2. Click **New Issue**.
+3. Choose an appropriate issue template, if one is available.
+4. Give your issue a clear and descriptive title.
+5. Provide the relevant information using the guidelines above.
+6. Submit your issue!
+
+Please keep issues focused on one topic, provide as much detail as possible, and be respectful when sharing feedback. Every useful report and suggestion is appreciated!
+
+---
+
 ## ⚙️ Requirements & Compatibility
 
 - **Minecraft Version:** 1.20.1 – 1.20.6
