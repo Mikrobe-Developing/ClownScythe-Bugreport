@@ -111,11 +111,31 @@ You can use this repository to report issues related to any part of the mod.
 
 If an issue is related to the mod, please report it even if you are unsure whether it is a bug.
 
+<details>
+<summary>What to Include?</summary>
+
+| Information | What to provide |
+|---|---|
+| Mod version | The exact ClownPierce's Scythe version |
+| Minecraft version | Your exact Minecraft version |
+| Mod loader | Fabric, including its version |
+| Fabric API | Installed version |
+| Java version | Java version used to launch Minecraft |
+| Environment | Singleplayer, LAN, or dedicated server |
+| Other mods | Other installed mods, especially those affecting combat, entities, world generation, or rendering |
+| Steps to reproduce | The exact actions that trigger the problem |
+| Expected behavior | What you thought should happen |
+| Actual behavior | What happened instead |
+| Logs | Relevant error messages, stack traces, or crash reports |
+| Reproducibility | Whether the issue happens every time or only occasionally |
+
+</details>
+
 ---
 
 ## 🔍 Before Opening an Issue
 
-<details> <summary>Before submitting a new report, please take a moment to check the following.</summary>
+<details><summary>Before submitting a new report, please take a moment to check the following.</summary>
 
 1. **Search existing issues.** Someone else may have already reported the same problem.
 2. **Check your mod version.** Make sure you're using a version intended for your Minecraft version.
@@ -124,9 +144,9 @@ If an issue is related to the mod, please report it even if you are unsure wheth
 5. **Check your configuration.** A disabled feature or customized value may explain the behavior.
 6. **Try to reproduce the issue.** If possible, repeat the same actions and see whether the bug happens again.
 7. **Test without other mods if practical.** This can help identify compatibility conflicts.
-</details>
 
 You do not need to perform every troubleshooting step before reporting a serious issue. If the game crashes, a world becomes corrupted, or the problem prevents you from playing, please report it with the information you have available.
+</details>
 
 ---
 
