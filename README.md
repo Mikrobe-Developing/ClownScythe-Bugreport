@@ -1,14 +1,8 @@
 # ClownPierce's Scythe 🩸
 
-<a href="https://modrinth.com/mod/clownscythe">
-  <img src="https://img.shields.io/badge/Modrinth-Download-1bd96a?logo=modrinth&logoColor=white" height="28">
-</a>
-<a href="https://www.curseforge.com/minecraft/mc-mods/clownpierce-scythe">
-  <img src="https://img.shields.io/badge/CurseForge-Download-orange?logo=curseforge&logoColor=white" height="28">
-</a>
-
+[![Modrinth](https://img.shields.io/badge/Modrinth-Download-1bd96a?logo=modrinth&logoColor=white)](https://modrinth.com/mod/clownscythe)
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-orange?logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/clownpierce-scythe)
 <br>
-
 [![GitHub](https://img.shields.io/badge/GitHub-Report%20an%20Issue-181717?logo=github&logoColor=white)](../../issues)
 [![Platform](https://img.shields.io/badge/Platform-Fabric-dbd0b4?logo=fabric)](https://fabricmc.net)
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.1--1.20.6-green?logo=minecraft)](https://minecraft.net)
